@@ -1,4 +1,4 @@
-# mdxiti
+# barcodes
 Easy to use Angular2 directives for files upload ([demo](http://valor-software.github.io/waffle/))
 
 [![Angular 2 Style Guide](https://mgechev.github.io/angular2-style-guide/images/badge.svg)](https://github.com/mgechev/angular2-style-guide)
